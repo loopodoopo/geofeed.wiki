@@ -1,5 +1,3 @@
-# Welcome to the geofeed wiki!
-
 The geofeed.py script builds a valid opengeofeed based on inet and inet6 blocks which are registered in the RIPE database for a specific maintainer object. 
 
 Once you build a opengeofeed.txt you can publish it for example at isp.google.com
